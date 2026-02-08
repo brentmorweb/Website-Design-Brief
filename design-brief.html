@@ -1,0 +1,2104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Website Design Brief</title>
+  <style>
+    :root{
+      /* Morweb Brand Colors */
+      --primary-1: #cceeeb;
+      --primary-2: #88d7d1;
+      --primary-3: #44c0b7;
+      --primary-4: #00a99d;
+      --primary-5: #00877e;
+      --primary-6: #00655e;
+      --primary-7: #00443f;
+      --primary: var(--primary-4);
+      --secondary-1: #fde9d0;
+      --secondary-2: #ffcd91;
+      --secondary-3: #ffbd6d;
+      --secondary-4: #ffac48;
+      --secondary-5: #cc8a3a;
+      --secondary-6: #99672b;
+      --secondary-7: #66451d;
+      --secondary: var(--secondary-4);
+      --third-1: #f5d7d9;
+      --third-2: #f1c4c6;
+      --third-3: #ecb0b3;
+      --third-4: #e79ca0;
+      --third-5: #b97d80;
+      --third-6: #8b5e60;
+      --third-7: #5c3e40;
+      --third: var(--third-4);
+      --fourth-1: #d9efe2;
+      --fourth-2: #c5e6d4;
+      --fourth-3: #b2dec5;
+      --fourth-4: #9fd6b7;
+      --fourth-5: #7fab92;
+      --fourth-6: #5f806e;
+      --fourth-7: #405649;
+      --fourth: var(--fourth-4);
+      /* Fonts */
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-family-heading: "Fraunces", Georgia, serif;
+      /* UI */
+      --bg: #fafbfc;
+      --card: #ffffff;
+      --text: #1a202c;
+      --text-light: #4a5568;
+      --border: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,.06);
+      --shadow: 0 4px 12px rgba(0,0,0,.08);
+      --shadow-lg: 0 8px 24px rgba(0,0,0,.12);
+      --radius: 12px;
+    }
+    
+    * { 
+      box-sizing: border-box; 
+      margin: 0;
+      padding: 0;
+    }
+    
+    html, body { height: 100%; }
+    
+    body {
+      font-family: var(--font-family);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    
+    /* Header */
+    header {
+      background: linear-gradient(135deg, var(--primary-5) 0%, var(--primary-6) 100%);
+      color: white;
+      padding: 48px 24px;
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    
+    h1 {
+      font-family: var(--font-family-heading);
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    
+    .subtitle {
+      font-size: 17px;
+      color: rgba(255,255,255,0.9);
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+    
+    .meta {
+      display: flex;
+      gap: 16px;
+      font-size: 14px;
+      color: rgba(255,255,255,0.8);
+      flex-wrap: wrap;
+    }
+    
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Main */
+    main {
+      padding: 40px 24px 80px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+    
+    /* Section */
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.2s;
+    }
+    
+    .section:hover {
+      box-shadow: var(--shadow);
+    }
+    
+    .section-header {
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--primary-1);
+    }
+    
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background: var(--primary);
+      color: white;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    
+    .section-title {
+      font-family: var(--font-family-heading);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+      letter-spacing: -0.01em;
+    }
+    
+    .section-desc {
+      font-size: 15px;
+      color: var(--text-light);
+      line-height: 1.5;
+    }
+
+    /* Tip Box */
+    .tip {
+      background: linear-gradient(135deg, var(--secondary-1) 0%, var(--secondary-2) 100%);
+      border-left: 4px solid var(--secondary);
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      font-size: 14px;
+      color: var(--secondary-7);
+      line-height: 1.6;
+    }
+    
+    .tip strong {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--secondary-6);
+    }
+
+    /* Fields */
+    .field {
+      margin-bottom: 24px;
+    }
+    
+    .field:last-child {
+      margin-bottom: 0;
+    }
+
+    label {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    
+    .label-hint {
+      font-weight: 400;
+      color: var(--text-light);
+      font-size: 14px;
+      display: block;
+      margin-top: 2px;
+    }
+    
+    .help {
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--text-light);
+    }
+
+    /* Inputs */
+    input[type="text"],
+    input[type="email"],
+    input[type="url"],
+    input[type="date"],
+    textarea,
+    select {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 15px;
+      transition: all 0.2s;
+      outline: none;
+    }
+    
+    input:focus,
+    textarea:focus,
+    select:focus {
+      border-color: var(--primary);
+      background: var(--card);
+      box-shadow: 0 0 0 3px var(--primary-1);
+    }
+    
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+    
+    input::placeholder,
+    textarea::placeholder {
+      color: #a0aec0;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Options */
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    
+    .option {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px;
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    
+    .option:hover {
+      border-color: var(--primary-2);
+      background: var(--primary-1);
+    }
+    
+    .option input {
+      margin-top: 2px;
+      cursor: pointer;
+      accent-color: var(--primary);
+    }
+    
+    .option-content {
+      flex: 1;
+    }
+    
+    .option-label {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text);
+      display: block;
+      margin-bottom: 2px;
+    }
+    
+    .option-hint {
+      font-size: 13px;
+      color: var(--text-light);
+    }
+
+    /* Tags */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    
+    .tag:hover {
+      border-color: var(--primary-2);
+      background: var(--primary-1);
+    }
+    
+    .tag input {
+      cursor: pointer;
+      accent-color: var(--primary);
+    }
+
+    /* Sliders */
+    .slider {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 20px;
+      border-radius: 8px;
+    }
+    
+    .slider-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    
+    .slider-label {
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--text);
+    }
+    
+    .slider-range {
+      font-size: 13px;
+      color: var(--text-light);
+    }
+    
+    input[type="range"] {
+      width: 100%;
+      height: 6px;
+      margin: 12px 0;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    
+    .slider-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--text-light);
+    }
+
+    /* Callout */
+    .callout {
+      background: var(--primary-1);
+      border: 1px solid var(--primary-2);
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    
+    .callout-title {
+      font-weight: 700;
+      color: var(--primary-7);
+      margin-bottom: 8px;
+    }
+    
+    .callout ul {
+      margin-left: 20px;
+      color: var(--primary-6);
+    }
+    
+    .callout li {
+      margin-bottom: 4px;
+    }
+
+    /* Actions */
+    .actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 24px 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      flex-wrap: wrap;
+    }
+    
+    .action-text {
+      font-size: 14px;
+      color: var(--text-light);
+    }
+    
+    .action-buttons {
+      display: flex;
+      gap: 12px;
+    }
+    
+    .btn {
+      padding: 12px 24px;
+      border: 2px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    
+    .btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-1);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+    
+    .btn-primary:hover {
+      background: var(--primary-5);
+      border-color: var(--primary-5);
+      box-shadow: 0 8px 16px rgba(0,169,157,0.3);
+    }
+    
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 32px 20px;
+      }
+      
+      h1 {
+        font-size: 28px;
+      }
+      
+      .section {
+        padding: 24px 20px;
+      }
+      
+      .actions {
+        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
+      }
+      
+      .action-buttons {
+        flex-direction: column;
+      }
+      
+      .btn {
+        width: 100%;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+      
+      .section {
+        box-shadow: none;
+        page-break-inside: avoid;
+      }
+      
+      .btn {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Website Design Brief</h1>
+      <p class="subtitle">
+        Help us understand your vision, goals, and preferences so we can create a website you'll love.
+      </p>
+      <div class="meta">
+        <div class="meta-item">⏱ 15-20 minutes</div>
+        <div class="meta-item">📋 21 sections</div>
+        <div class="meta-item">💡 Helpful tips included</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <form>
+
+        <!-- Section 0: Contact Info -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">0</div>
+            <h2 class="section-title">Contact Information</h2>
+            <p class="section-desc">Let us know who you are and how to reach you.</p>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="org">Organization Name</label>
+              <input id="org" name="org" type="text" placeholder="ABC Nonprofit" />
+            </div>
+            <div class="field">
+              <label for="contact">Your Name</label>
+              <input id="contact" name="contact" type="text" placeholder="Jane Doe" />
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" placeholder="jane@example.org" />
+            </div>
+            <div class="field">
+              <label for="site">Current Website (if you have one)</label>
+              <input id="site" name="site" type="url" placeholder="https://example.org" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 1: Goals -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">1</div>
+            <h2 class="section-title">Your Goals</h2>
+            <p class="section-desc">What do you want this website to accomplish?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Be specific. Instead of "get more visitors," try "increase event registrations by making the calendar easier to find."
+          </div>
+
+          <div class="field">
+            <label for="goal1">What's the main goal of your new website?</label>
+            <textarea id="goal1" name="goal1" placeholder="Example: Make it easier for people to find our services, increase donations, and showcase our impact stories."></textarea>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="feel5s">
+                How should visitors feel when they land on your site?
+                <span class="label-hint">Choose 3-5 feelings</span>
+              </label>
+              <input id="feel5s" name="feel5s" type="text" placeholder="Welcomed, inspired, informed, confident..." />
+            </div>
+
+            <div class="field">
+              <label for="billboard">
+                If your homepage were a billboard, what would it say?
+                <span class="label-hint">Your core message in one sentence</span>
+              </label>
+              <input id="billboard" name="billboard" type="text" placeholder="Supporting local families with housing and meals" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="topActions">What are the top 3 things you want visitors to do?</label>
+            <textarea id="topActions" name="topActions" placeholder="Example:
+1. Donate to our programs
+2. Register for upcoming events
+3. Contact us for help"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="success">How will you know this redesign was successful?</label>
+            <textarea id="success" name="success" placeholder="Example: Fewer support calls, more online donations, team is proud to share the site"></textarea>
+          </div>
+        </div>
+
+        <!-- Section 2: Audience -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">2</div>
+            <h2 class="section-title">Your Audience</h2>
+            <p class="section-desc">Who will be using this website?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Different audiences need different designs. A site for seniors needs larger text and simpler navigation than one for tech professionals.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="audienceMain">Who is your primary audience?</label>
+              <textarea id="audienceMain" name="audienceMain" placeholder="Be specific: donors, program participants, volunteers, seniors, professionals, students..."></textarea>
+            </div>
+            <div class="field">
+              <label for="audienceOther">Any secondary audiences?</label>
+              <textarea id="audienceOther" name="audienceOther" placeholder="Funders, board members, partner organizations..."></textarea>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>How tech-savvy is your typical visitor?</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="techComfort" value="Low" />
+                  <div class="option-content">
+                    <span class="option-label">Not very comfortable</span>
+                    <span class="option-hint">Needs simple navigation and clear guidance</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="techComfort" value="Medium" />
+                  <div class="option-content">
+                    <span class="option-label">Moderately comfortable</span>
+                    <span class="option-hint">Can navigate but appreciates clarity</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="techComfort" value="High" />
+                  <div class="option-content">
+                    <span class="option-label">Very comfortable</span>
+                    <span class="option-hint">Can handle complex features</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>What devices do they use most?</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="devices" value="Mostly mobile" />
+                  <div class="option-content">
+                    <span class="option-label">Mostly phones</span>
+                    <span class="option-hint">Design must work perfectly on small screens</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="devices" value="Mixed" />
+                  <div class="option-content">
+                    <span class="option-label">Mix of phones and computers</span>
+                    <span class="option-hint">Balanced approach for all devices</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="devices" value="Mostly desktop" />
+                  <div class="option-content">
+                    <span class="option-label">Mostly computers</span>
+                    <span class="option-hint">Can use more screen space</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="audPain">What frustrates visitors about your current site?</label>
+            <textarea id="audPain" name="audPain" placeholder="Example: Hard to find services, menu is confusing, looks outdated, too slow on mobile..."></textarea>
+          </div>
+        </div>
+
+        <!-- Section 3: Brand & Personality -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">3</div>
+            <h2 class="section-title">Brand & Personality</h2>
+            <p class="section-desc">How should your website look and feel?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> The words you choose directly influence our design decisions. "Modern and trustworthy" suggests clean fonts, while "elegant and classic" suggests more traditional styling.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="brandGuide">Do you have brand guidelines?</label>
+              <select id="brandGuide" name="brandGuide">
+                <option value="">— Select —</option>
+                <option>Yes, we can share them</option>
+                <option>Partial guidelines only</option>
+                <option>No, we need help defining our brand</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="brandRules">Any brand rules we must follow?</label>
+              <input id="brandRules" name="brandRules" type="text" placeholder="Specific colors, logo usage, photo style..." />
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="callout">
+              <div class="callout-title">Choose words that describe your ideal website</div>
+              <ul>
+                <li>Pick 3-5 words you want your site to feel like</li>
+                <li>Then pick 3+ words you want to avoid</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Pick 3-5 words you WANT</label>
+            <div class="tags">
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Modern" /> Modern</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Classic" /> Classic</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Bold" /> Bold</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Clean" /> Clean</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Minimal" /> Minimal</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Warm" /> Warm</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Trustworthy" /> Trustworthy</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Premium" /> Premium</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Youthful" /> Youthful</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Elegant" /> Elegant</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Energetic" /> Energetic</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Calm" /> Calm</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Approachable" /> Approachable</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Professional" /> Professional</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Creative" /> Creative</label>
+              <label class="tag"><input type="checkbox" name="feelDesired" value="Playful" /> Playful</label>
+            </div>
+            <div class="help">Add your own: <input style="margin-top:8px; max-width:400px;" type="text" name="feelDesiredOther" placeholder="mission-driven, scientific, outdoorsy..." /></div>
+          </div>
+
+          <div class="field">
+            <label>Pick 3+ words you DON'T WANT</label>
+            <div class="tags">
+              <label class="tag"><input type="checkbox" name="feelAvoid" value="Corporate" /> Corporate</label>
+              <label class="tag"><input type="checkbox" name="feelAvoid" value="Cold" /> Cold</label>
+              <label class="tag"><input type="checkbox" name="feelAvoid" value="Cluttered" /> Cluttered</label>
+              <label class="tag"><input type="checkbox" name="feelAvoid" value="Outdated" /> Outdated</label>
+              <label class="tag"><input type="checkbox" name="feelAvoid" value="Boring" /> Boring</label>
+              <label class="tag"><input type="checkbox" name="feelAvoid" value="Too busy" /> Too busy</label>
+              <label class="tag"><input type="checkbox" name="feelAvoid" value="Too playful" /> Too playful</label>
+              <label class="tag"><input type="checkbox" name="feelAvoid" value="Too flashy" /> Too flashy</label>
+            </div>
+            <div class="help">Add your own: <input style="margin-top:8px; max-width:400px;" type="text" name="feelAvoidOther" placeholder="salesy, stiff, chaotic..." /></div>
+          </div>
+        </div>
+
+        <!-- Section 4: Design Style -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">4</div>
+            <h2 class="section-title">Design Style Direction</h2>
+            <p class="section-desc">Which overall aesthetic is closest to what you want?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Think about websites you admire. Which category do they fall into? This helps prevent "modern" meaning different things to different people.
+          </div>
+
+          <div class="field">
+            <label>Choose the style closest to your vision</label>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="styleBucket" value="Clean & Minimal" />
+                <div class="option-content">
+                  <span class="option-label">Clean & Minimal</span>
+                  <span class="option-hint">Lots of white space, simple layout, easy to read</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucket" value="Bold & Modern" />
+                <div class="option-content">
+                  <span class="option-label">Bold & Modern</span>
+                  <span class="option-hint">Big typography, strong colors, eye-catching</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucket" value="Classic / Traditional" />
+                <div class="option-content">
+                  <span class="option-label">Classic / Traditional</span>
+                  <span class="option-hint">Formal, established, institutional trust</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucket" value="Friendly & Community" />
+                <div class="option-content">
+                  <span class="option-label">Friendly & Welcoming</span>
+                  <span class="option-hint">Warm colors, soft shapes, approachable</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucket" value="Premium / Luxury" />
+                <div class="option-content">
+                  <span class="option-label">Premium / Luxury</span>
+                  <span class="option-hint">Polished, high-end, elegant</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucket" value="Fun / Playful" />
+                <div class="option-content">
+                  <span class="option-label">Fun / Playful</span>
+                  <span class="option-hint">Illustrations, bright colors, personality</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucket" value="Corporate / Clean Professional" />
+                <div class="option-content">
+                  <span class="option-label">Corporate / Professional</span>
+                  <span class="option-hint">Structured, efficient, business-focused</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Which style is the OPPOSITE of what you want?</label>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="styleBucketOpposite" value="Clean & Minimal" />
+                <div class="option-content">
+                  <span class="option-label">Clean & Minimal</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucketOpposite" value="Bold & Modern" />
+                <div class="option-content">
+                  <span class="option-label">Bold & Modern</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucketOpposite" value="Classic / Traditional" />
+                <div class="option-content">
+                  <span class="option-label">Classic / Traditional</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucketOpposite" value="Friendly & Community" />
+                <div class="option-content">
+                  <span class="option-label">Friendly & Welcoming</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucketOpposite" value="Premium / Luxury" />
+                <div class="option-content">
+                  <span class="option-label">Premium / Luxury</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucketOpposite" value="Fun / Playful" />
+                <div class="option-content">
+                  <span class="option-label">Fun / Playful</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="styleBucketOpposite" value="Corporate / Clean Professional" />
+                <div class="option-content">
+                  <span class="option-label">Corporate / Professional</span>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5: Design Preferences -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">5</div>
+            <h2 class="section-title">Design Balance</h2>
+            <p class="section-desc">Slide each scale to show your preferences. No right answers—just gut feelings.</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Don't overthink these. Your first instinct is usually correct.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <div class="slider">
+                <div class="slider-header">
+                  <span class="slider-label">Modern ↔ Traditional</span>
+                  <span class="slider-range">1-10</span>
+                </div>
+                <input type="range" name="slider_modern_trad" min="1" max="10" value="5" />
+                <div class="slider-labels">
+                  <span>Modern</span>
+                  <span>Traditional</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="slider">
+                <div class="slider-header">
+                  <span class="slider-label">Minimal ↔ Detailed</span>
+                  <span class="slider-range">1-10</span>
+                </div>
+                <input type="range" name="slider_min_detail" min="1" max="10" value="5" />
+                <div class="slider-labels">
+                  <span>Minimal</span>
+                  <span>Detailed</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="slider">
+                <div class="slider-header">
+                  <span class="slider-label">Calm ↔ Energetic</span>
+                  <span class="slider-range">1-10</span>
+                </div>
+                <input type="range" name="slider_calm_energy" min="1" max="10" value="5" />
+                <div class="slider-labels">
+                  <span>Calm</span>
+                  <span>Energetic</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="slider">
+                <div class="slider-header">
+                  <span class="slider-label">Corporate ↔ Community</span>
+                  <span class="slider-range">1-10</span>
+                </div>
+                <input type="range" name="slider_corp_comm" min="1" max="10" value="5" />
+                <div class="slider-labels">
+                  <span>Corporate</span>
+                  <span>Community</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="slider">
+                <div class="slider-header">
+                  <span class="slider-label">Serious ↔ Fun</span>
+                  <span class="slider-range">1-10</span>
+                </div>
+                <input type="range" name="slider_serious_fun" min="1" max="10" value="5" />
+                <div class="slider-labels">
+                  <span>Serious</span>
+                  <span>Fun</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="slider">
+                <div class="slider-header">
+                  <span class="slider-label">Text-heavy ↔ Visual</span>
+                  <span class="slider-range">1-10</span>
+                </div>
+                <input type="range" name="slider_text_visual" min="1" max="10" value="5" />
+                <div class="slider-labels">
+                  <span>Text</span>
+                  <span>Visual</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="slider">
+              <div class="slider-header">
+                <span class="slider-label">Simple Navigation ↔ Many Options</span>
+                <span class="slider-range">1-10</span>
+              </div>
+              <input type="range" name="slider_nav" min="1" max="10" value="5" />
+              <div class="slider-labels">
+                <span>Simple</span>
+                <span>Many options</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 6: Layout -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">6</div>
+            <h2 class="section-title">Layout & Structure</h2>
+            <p class="section-desc">How should content be organized on your pages?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Long scrolling pages work well for storytelling. Navigation-heavy sites work better for quick reference and large content libraries.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Page style preference</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="pageStyle" value="Long scrolling" />
+                  <div class="option-content">
+                    <span class="option-label">Long scrolling pages</span>
+                    <span class="option-hint">Story-driven, modern feel</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="pageStyle" value="Navigation heavy" />
+                  <div class="option-content">
+                    <span class="option-label">Shorter pages with more navigation</span>
+                    <span class="option-hint">Content split across pages</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="pageStyle" value="Balanced" />
+                  <div class="option-content">
+                    <span class="option-label">Balanced mix</span>
+                    <span class="option-hint">Combination approach</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Content width preference</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="widthPref" value="Wide" />
+                  <div class="option-content">
+                    <span class="option-label">Wide / full screen</span>
+                    <span class="option-hint">Modern and immersive</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="widthPref" value="Centered" />
+                  <div class="option-content">
+                    <span class="option-label">Centered / contained</span>
+                    <span class="option-hint">Classic and focused</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="widthPref" value="Mix" />
+                  <div class="option-content">
+                    <span class="option-label">Mix of both</span>
+                    <span class="option-hint">Full-width with centered content</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Section styling (choose any that appeal to you)</label>
+            <div class="options">
+              <label class="option">
+                <input type="checkbox" name="sectionStyle" value="Clean blocks" />
+                <div class="option-content">
+                  <span class="option-label">Clean blocks/rows</span>
+                  <span class="option-hint">Simple stacked sections</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="sectionStyle" value="Cards" />
+                <div class="option-content">
+                  <span class="option-label">Cards/tiles</span>
+                  <span class="option-hint">Modular card design</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="sectionStyle" value="Overlaps" />
+                <div class="option-content">
+                  <span class="option-label">Creative overlaps/layers</span>
+                  <span class="option-hint">More visual interest</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="sectionStyle" value="Curves" />
+                <div class="option-content">
+                  <span class="option-label">Curved/angled shapes</span>
+                  <span class="option-hint">Modern and dynamic</span>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 7: Typography -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">7</div>
+            <h2 class="section-title">Typography</h2>
+            <p class="section-desc">Font choices dramatically affect how your site feels.</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Sans-serif fonts (like this text) feel modern and clean. Serif fonts feel traditional and editorial.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Typography direction</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="typeDirection" value="Modern sans-serif" />
+                  <div class="option-content">
+                    <span class="option-label">Modern sans-serif</span>
+                    <span class="option-hint">Clean and contemporary</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="typeDirection" value="Classic serif" />
+                  <div class="option-content">
+                    <span class="option-label">Classic serif</span>
+                    <span class="option-hint">Traditional and editorial</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="typeDirection" value="Bold headers" />
+                  <div class="option-content">
+                    <span class="option-label">Bold impactful headers</span>
+                    <span class="option-hint">Strong visual hierarchy</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="typeDirection" value="Friendly rounded" />
+                  <div class="option-content">
+                    <span class="option-label">Friendly rounded</span>
+                    <span class="option-hint">Soft and approachable</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="typeNotes">Any font preferences or requirements?</label>
+              <textarea id="typeNotes" name="typeNotes" placeholder="Example: We like clean fonts like Inter. Avoid thin/hard-to-read fonts. We have brand fonts we can share."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 8: Color -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">8</div>
+            <h2 class="section-title">Color Style</h2>
+            <p class="section-desc">How should color be used throughout the site?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Most professional sites use neutral backgrounds with strategic pops of brand color. Full color coverage can feel overwhelming.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Color usage</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="colorIntensity" value="Neutral with accents" />
+                  <div class="option-content">
+                    <span class="option-label">Mostly neutral with color accents</span>
+                    <span class="option-hint">Professional and clean</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="colorIntensity" value="Balanced" />
+                  <div class="option-content">
+                    <span class="option-label">Balanced brand colors</span>
+                    <span class="option-hint">Colors across sections</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="colorIntensity" value="Bold" />
+                  <div class="option-content">
+                    <span class="option-label">Bold and colorful</span>
+                    <span class="option-hint">High energy and coverage</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Color temperature</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="colorTemp" value="Warm" />
+                  <div class="option-content">
+                    <span class="option-label">Warm colors</span>
+                    <span class="option-hint">Reds, oranges, yellows</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="colorTemp" value="Cool" />
+                  <div class="option-content">
+                    <span class="option-label">Cool colors</span>
+                    <span class="option-hint">Blues, greens, purples</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="colorTemp" value="Neutral" />
+                  <div class="option-content">
+                    <span class="option-label">No preference</span>
+                    <span class="option-hint">Follow brand colors</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="colorsLocked">Can we adjust your brand colors?</label>
+              <select id="colorsLocked" name="colorsLocked">
+                <option value="">— Select —</option>
+                <option>Must use existing colors only</option>
+                <option>Minor adjustments okay</option>
+                <option>Open to refining the palette</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="colorsAvoid">Any colors to avoid?</label>
+              <input id="colorsAvoid" name="colorsAvoid" type="text" placeholder="Neon colors, bright red..." />
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 9: Photography -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">9</div>
+            <h2 class="section-title">Photography & Images</h2>
+            <p class="section-desc">Images set the tone and build trust.</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Authentic photos of real people build more trust than generic stock photos. Plan to invest in photography if you don't have it.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Do you have professional photos?</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="photoAvail" value="Yes" />
+                  <div class="option-content">
+                    <span class="option-label">Yes</span>
+                    <span class="option-hint">We have photos we can use</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="photoAvail" value="Some" />
+                  <div class="option-content">
+                    <span class="option-label">Some</span>
+                    <span class="option-hint">May need to supplement</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="photoAvail" value="No" />
+                  <div class="option-content">
+                    <span class="option-label">No</span>
+                    <span class="option-hint">Need stock photos or new photography</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Image style preference</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="imageStyle" value="Candid people" />
+                  <div class="option-content">
+                    <span class="option-label">Real candid people</span>
+                    <span class="option-hint">Authentic and emotional</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="imageStyle" value="Polished" />
+                  <div class="option-content">
+                    <span class="option-label">Polished professional</span>
+                    <span class="option-hint">Controlled and staged</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="imageStyle" value="Nature" />
+                  <div class="option-content">
+                    <span class="option-label">Nature/environment</span>
+                    <span class="option-hint">Landscapes and settings</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="imageStyle" value="Abstract" />
+                  <div class="option-content">
+                    <span class="option-label">Abstract/textures</span>
+                    <span class="option-hint">Modern and flexible</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="imageStyle" value="Minimal" />
+                  <div class="option-content">
+                    <span class="option-label">Minimal imagery</span>
+                    <span class="option-hint">Icon and information focused</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="imageNotes">Any image requirements or preferences?</label>
+            <textarea id="imageNotes" name="imageNotes" placeholder="Example: Prefer diverse/inclusive photos. Avoid cheesy stock photos. Show real clients."></textarea>
+          </div>
+        </div>
+
+        <!-- Section 10: Icons & Graphics -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">10</div>
+            <h2 class="section-title">Icons & Illustrations</h2>
+            <p class="section-desc">Visual elements that support your content.</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Icons help visitors scan content faster. The right amount adds clarity; too many can feel childish.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Icon usage</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="icons" value="Moderate" />
+                  <div class="option-content">
+                    <span class="option-label">Moderate use</span>
+                    <span class="option-hint">Helpful for clarity</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="icons" value="Heavy" />
+                  <div class="option-content">
+                    <span class="option-label">Heavy use</span>
+                    <span class="option-hint">More personality</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="icons" value="Minimal" />
+                  <div class="option-content">
+                    <span class="option-label">Minimal</span>
+                    <span class="option-hint">Content-first approach</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Icon style</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="iconStyle" value="Outline" />
+                  <div class="option-content">
+                    <span class="option-label">Outline</span>
+                    <span class="option-hint">Clean and modern</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="iconStyle" value="Filled" />
+                  <div class="option-content">
+                    <span class="option-label">Filled/solid</span>
+                    <span class="option-hint">Bold and clear</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="iconStyle" value="Detailed" />
+                  <div class="option-content">
+                    <span class="option-label">Detailed/illustrative</span>
+                    <span class="option-hint">Custom feel</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="iconStyle" value="No preference" />
+                  <div class="option-content">
+                    <span class="option-label">No preference</span>
+                    <span class="option-hint">Match overall style</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 11: Animation -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">11</div>
+            <h2 class="section-title">Animation & Motion</h2>
+            <p class="section-desc">How much movement should the site have?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Subtle animations feel polished. Heavy motion can slow performance and distract from content.
+          </div>
+
+          <div class="field">
+            <label>Animation level</label>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="motion" value="Simple" />
+                <div class="option-content">
+                  <span class="option-label">Keep it simple</span>
+                  <span class="option-hint">Fast and accessible</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="motion" value="Subtle" />
+                <div class="option-content">
+                  <span class="option-label">Subtle polish</span>
+                  <span class="option-hint">Gentle fades and hovers</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="motion" value="Dynamic" />
+                <div class="option-content">
+                  <span class="option-label">More dynamic</span>
+                  <span class="option-hint">Parallax, counters, effects</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Interactive elements (optional)</label>
+            <div class="options">
+              <label class="option">
+                <input type="checkbox" name="interactive" value="Sliders" />
+                <div class="option-content">
+                  <span class="option-label">Image sliders/carousels</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="interactive" value="Counters" />
+                <div class="option-content">
+                  <span class="option-label">Animated counters/stats</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="interactive" value="Parallax" />
+                <div class="option-content">
+                  <span class="option-label">Parallax scroll effects</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="interactive" value="Video" />
+                <div class="option-content">
+                  <span class="option-label">Video (background or embedded)</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="interactive" value="Map" />
+                <div class="option-content">
+                  <span class="option-label">Interactive map</span>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 12: Homepage -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">12</div>
+            <h2 class="section-title">Homepage Priorities</h2>
+            <p class="section-desc">What matters most on your homepage?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Focus on 1-2 primary goals. Everything else is secondary. Less is more.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="aboveFold">What must be visible immediately (without scrolling)?</label>
+              <textarea id="aboveFold" name="aboveFold" placeholder="Primary message, donate button, program highlights..."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="homeSections">Top 5 homepage sections</label>
+              <textarea id="homeSections" name="homeSections" placeholder="Example: Hero, Programs, Impact stats, Events, News..."></textarea>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Homepage approach</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="homeType" value="Storytelling" />
+                  <div class="option-content">
+                    <span class="option-label">Storytelling/marketing</span>
+                    <span class="option-hint">Emotional narrative</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="homeType" value="Portal" />
+                  <div class="option-content">
+                    <span class="option-label">Navigation hub</span>
+                    <span class="option-hint">Quick links to content</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="homeType" value="Balanced" />
+                  <div class="option-content">
+                    <span class="option-label">Balanced mix</span>
+                    <span class="option-hint">Combination approach</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="primaryCTA">What's the ONE primary button/action?</label>
+              <input id="primaryCTA" name="primaryCTA" type="text" placeholder="Donate, Register, Contact Us..." />
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 13: Navigation -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">13</div>
+            <h2 class="section-title">Navigation</h2>
+            <p class="section-desc">How should visitors move around your site?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Simple menus (5-7 items) work best on mobile. Group content under broader categories if needed.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Menu complexity</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="menuStructure" value="Simple" />
+                  <div class="option-content">
+                    <span class="option-label">Simple (5-7 items)</span>
+                    <span class="option-hint">Easy to scan</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="menuStructure" value="Robust" />
+                  <div class="option-content">
+                    <span class="option-label">More options</span>
+                    <span class="option-hint">Dropdown menus</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="menuStructure" value="Mega" />
+                  <div class="option-content">
+                    <span class="option-label">Mega menu</span>
+                    <span class="option-hint">For large sites</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Header behavior</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="headerBehavior" value="Sticky" />
+                  <div class="option-content">
+                    <span class="option-label">Sticky header</span>
+                    <span class="option-hint">Follows as you scroll</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="headerBehavior" value="Normal" />
+                  <div class="option-content">
+                    <span class="option-label">Normal header</span>
+                    <span class="option-hint">Scrolls away</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Quick access buttons in header</label>
+            <div class="options">
+              <label class="option">
+                <input type="checkbox" name="headerButtons" value="Donate" />
+                <div class="option-content">
+                  <span class="option-label">Donate</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="headerButtons" value="Register" />
+                <div class="option-content">
+                  <span class="option-label">Register/Sign up</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="headerButtons" value="Contact" />
+                <div class="option-content">
+                  <span class="option-label">Contact</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="headerButtons" value="Login" />
+                <div class="option-content">
+                  <span class="option-label">Login/Account</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="headerButtons" value="Search" />
+                <div class="option-content">
+                  <span class="option-label">Search</span>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 14: Features -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">14</div>
+            <h2 class="section-title">Features & Functionality</h2>
+            <p class="section-desc">What specific features do you need?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Check only what you'll use in the first 6 months. You can always add more later.
+          </div>
+
+          <div class="field">
+            <label>Select needed features</label>
+            <div class="options">
+              <label class="option">
+                <input type="checkbox" name="features" value="Events" />
+                <div class="option-content">
+                  <span class="option-label">Events calendar</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="features" value="News" />
+                <div class="option-content">
+                  <span class="option-label">News/blog</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="features" value="Donations" />
+                <div class="option-content">
+                  <span class="option-label">Online donations/payments</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="features" value="Membership" />
+                <div class="option-content">
+                  <span class="option-label">Member login area</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="features" value="Staff" />
+                <div class="option-content">
+                  <span class="option-label">Staff directory</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="features" value="Forms" />
+                <div class="option-content">
+                  <span class="option-label">Contact/registration forms</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="features" value="Jobs" />
+                <div class="option-content">
+                  <span class="option-label">Job postings</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="features" value="Multilingual" />
+                <div class="option-content">
+                  <span class="option-label">Multiple languages</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="checkbox" name="features" value="Resources" />
+                <div class="option-content">
+                  <span class="option-label">Resource library/downloads</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="integrations">Any integrations needed?</label>
+            <textarea id="integrations" name="integrations" placeholder="Salesforce, Mailchimp, Stripe, Eventbrite, payment processors..."></textarea>
+          </div>
+        </div>
+
+        <!-- Section 15: Accessibility -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">15</div>
+            <h2 class="section-title">Accessibility</h2>
+            <p class="section-desc">Does your site need to meet accessibility standards?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> WCAG 2.1 AA is the standard for nonprofits, government, and education sites.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Accessibility requirements</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="a11y" value="WCAG AA" />
+                  <div class="option-content">
+                    <span class="option-label">WCAG 2.1 AA compliance</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="a11y" value="Best practices" />
+                  <div class="option-content">
+                    <span class="option-label">General best practices</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="a11y" value="Not sure" />
+                  <div class="option-content">
+                    <span class="option-label">Not sure</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="a11yNotes">Any specific accessibility needs?</label>
+              <textarea id="a11yNotes" name="a11yNotes" placeholder="Large text options, screen reader support, keyboard navigation..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 16: Inspiration -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">16</div>
+            <h2 class="section-title">Design Inspiration</h2>
+            <p class="section-desc">Show us examples of sites you love (and don't love).</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Be specific about what you like. "Clean layout" is vague. "Love the big photos and simple menu" is helpful.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="loveSites">
+                3 websites you LOVE
+                <span class="label-hint">Include URLs and explain why</span>
+              </label>
+              <textarea id="loveSites" name="loveSites" placeholder="Example:
+https://example.org — Love the clean spacing and simple navigation
+https://sample.com — Great use of photos and color
+https://demo.org — Love how easy it is to find services"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="hateSites">
+                2 websites you DON'T like
+                <span class="label-hint">What should we avoid?</span>
+              </label>
+              <textarea id="hateSites" name="hateSites" placeholder="Example:
+https://example.org — Too cluttered, hard to read
+https://sample.com — Confusing navigation"></textarea>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="wishSite">Any features you've seen elsewhere that you'd love to have?</label>
+            <textarea id="wishSite" name="wishSite" placeholder="Modern event calendar, donor impact dashboard, easy-to-use forms..."></textarea>
+          </div>
+        </div>
+
+        <!-- Section 17: Content -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">17</div>
+            <h2 class="section-title">Content & Migration</h2>
+            <p class="section-desc">Let's talk about your existing content.</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Content takes longer than most people expect. Be realistic about who can organize and update it.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="pageCount">How many pages does your current site have?</label>
+              <input id="pageCount" name="pageCount" type="text" placeholder="Roughly 60 pages..." />
+            </div>
+
+            <div class="field">
+              <label>Are we moving all content or just key pages?</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="migrationScope" value="All" />
+                  <div class="option-content">
+                    <span class="option-label">All content</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="migrationScope" value="Key only" />
+                  <div class="option-content">
+                    <span class="option-label">Key pages only</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="migrationScope" value="Not sure" />
+                  <div class="option-content">
+                    <span class="option-label">Not sure yet</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Who will update and organize content?</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="contentOwner" value="Client" />
+                  <div class="option-content">
+                    <span class="option-label">We will</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="contentOwner" value="Morweb" />
+                  <div class="option-content">
+                    <span class="option-label">Morweb</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="contentOwner" value="Shared" />
+                  <div class="option-content">
+                    <span class="option-label">Shared effort</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="pdfs">Are your documents and PDFs organized?</label>
+              <select id="pdfs" name="pdfs">
+                <option value="">— Select —</option>
+                <option>Yes, ready to go</option>
+                <option>Somewhat, needs cleanup</option>
+                <option>No, need help organizing</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="redirects">Any old pages we should redirect (not rebuild)?</label>
+            <textarea id="redirects" name="redirects" placeholder="Outdated programs, old PDFs, retired content..."></textarea>
+          </div>
+        </div>
+
+        <!-- Section 18: Approvals -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">18</div>
+            <h2 class="section-title">Approvals & Decision Making</h2>
+            <p class="section-desc">Who needs to review and approve the design?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> One decision maker + consolidated feedback = faster project. Multiple separate reviewers = slower progress.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="decisionMaker">Who makes the final decision?</label>
+              <input id="decisionMaker" name="decisionMaker" type="text" placeholder="Name and role" />
+            </div>
+
+            <div class="field">
+              <label for="reviewers">Who else will review designs?</label>
+              <input id="reviewers" name="reviewers" type="text" placeholder="Board committee, marketing team..." />
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>How should we collect feedback?</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="feedbackCollection" value="Consolidated" />
+                  <div class="option-content">
+                    <span class="option-label">One consolidated response</span>
+                    <span class="option-hint">Recommended</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="feedbackCollection" value="Separate" />
+                  <div class="option-content">
+                    <span class="option-label">Multiple separate responses</span>
+                    <span class="option-hint">Can slow things down</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="revisions">How many revision rounds do you expect?</label>
+              <input id="revisions" name="revisions" type="text" placeholder="1-2 rounds..." />
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 19: Timeline -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">19</div>
+            <h2 class="section-title">Timeline & Launch</h2>
+            <p class="section-desc">When do you need this live?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> If your deadline is flexible, say so. If it's tied to an event, we need to know.
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label for="launchDate">Target launch date</label>
+              <input id="launchDate" name="launchDate" type="date" />
+              <div class="help">Leave blank if flexible</div>
+            </div>
+
+            <div class="field">
+              <label for="launchWhy">Is this tied to a specific event?</label>
+              <input id="launchWhy" name="launchWhy" type="text" placeholder="Annual fundraiser, conference..." />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="delayImpact">What happens if we launch a bit later?</label>
+            <textarea id="delayImpact" name="delayImpact" placeholder="We miss a campaign, minimal impact, board expectations..."></textarea>
+          </div>
+        </div>
+
+        <!-- Section 20: Expectations -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">20</div>
+            <h2 class="section-title">Project Approach</h2>
+            <p class="section-desc">What kind of customization do you expect?</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> Template-based sites launch faster and cost less. Custom sites take longer but are more unique. Both can look great.
+          </div>
+
+          <div class="field">
+            <label>Design approach</label>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="customLevel" value="Template" />
+                <div class="option-content">
+                  <span class="option-label">Template-based with customization</span>
+                  <span class="option-hint">Faster and cost-effective</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="customLevel" value="Custom" />
+                <div class="option-content">
+                  <span class="option-label">Highly custom design</span>
+                  <span class="option-hint">More time and budget</span>
+                </div>
+              </label>
+              <label class="option">
+                <input type="radio" name="customLevel" value="Not sure" />
+                <div class="option-content">
+                  <span class="option-label">Not sure</span>
+                  <span class="option-hint">We'll recommend</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="field">
+              <label>Can we use stock photos if needed?</label>
+              <div class="options">
+                <label class="option">
+                  <input type="radio" name="stockOk" value="Yes" />
+                  <div class="option-content">
+                    <span class="option-label">Yes</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="stockOk" value="No" />
+                  <div class="option-content">
+                    <span class="option-label">No, real photos only</span>
+                  </div>
+                </label>
+                <label class="option">
+                  <input type="radio" name="stockOk" value="Maybe" />
+                  <div class="option-content">
+                    <span class="option-label">Limited use okay</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="budgetNotes">Any budget considerations? (optional)</label>
+              <textarea id="budgetNotes" name="budgetNotes" placeholder="Budget range, priorities..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 21: Final Questions -->
+        <div class="section">
+          <div class="section-header">
+            <div class="section-number">21</div>
+            <h2 class="section-title">The Most Important Questions</h2>
+            <p class="section-desc">If you answer nothing else, answer these.</p>
+          </div>
+
+          <div class="tip">
+            <strong>💡 Tip:</strong> These often reveal the most valuable insights. Be honest—it helps us design better.
+          </div>
+
+          <div class="field">
+            <label for="hateCurrent">What do you hate most about your current website?</label>
+            <textarea id="hateCurrent" name="hateCurrent" placeholder="Looks outdated, hard to find things, not mobile-friendly..."></textarea>
+          </div>
+
+          <div class="field">
+            <label for="complaint">What's the #1 complaint you hear from visitors?</label>
+            <textarea id="complaint" name="complaint" placeholder='"I can\'t find the form," "Where are the events?"...'></textarea>
+          </div>
+
+          <div class="field">
+            <label for="magicWand">If you could fix ONE thing, what would it be?</label>
+            <textarea id="magicWand" name="magicWand" placeholder="Make services easy to find, increase donations..."></textarea>
+          </div>
+
+          <div class="field">
+            <label for="misunderstand">What do people misunderstand about your organization?</label>
+            <textarea id="misunderstand" name="misunderstand" placeholder="They think we only do X, but we also do Y and Z..."></textarea>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="actions">
+          <div class="action-text">
+            <strong>Ready to share?</strong> Save as PDF or print to share your responses with the team.
+          </div>
+          <div class="action-buttons">
+            <button class="btn" type="reset">Clear Form</button>
+            <button class="btn btn-primary" type="button" onclick="window.print()">💾 Save as PDF</button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </main>
+</body>
+</html>
